@@ -4,9 +4,11 @@
 
 
 _This template is meant to guide.  You are always free to change it however you'd like for your contributor summoning._
+_I've included the plain-text for the [markdown](https://thesolarpunk.club/guides/markdown) of the template and what it would look like on SSB/hackMD 
 
 ----
 
+```
 Name:
 The {{Name of Month}} Contributors' Call!
 
@@ -48,4 +50,5 @@ information_source - the gathering time displayed is in your timezone (e.g. 9am 
 During the call, we'll need someone to help keep notes on the above hackmd.  If you want to be this awesome person, let me know in the comments!
 
 {{When a note-taker is found, you can remove this part from the gathering description!}}
-
+```
+**Output**
