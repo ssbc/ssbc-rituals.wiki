@@ -22,8 +22,6 @@ What We don't want:
 - too much paperwork
 - 100% perfect completion
 ```
-_and now the prompts!_
-
 ----
 And now, the template!  You can simply copy this markdown, fill it out, and paste it in SSB.  The template is a beginning guide.  If you find your adventurer's proposal is better structured in some other way, then hell yeah do it that way!  These prompts help provide good context, though, so the community understands the adventure you're proposing. 
 
