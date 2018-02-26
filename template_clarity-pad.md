@@ -1,9 +1,7 @@
 :template:grant:
 
-#Template: Clarity Pad
-
-_For background, read [our Clarity Pad page](clarity-pad)_
-_To copy this template, click the Raw button in the top right.  This will give you the raw markdown, which can be copy-pasted all easy-like into your own hackMD document._
+# Template: Clarity Pad
+_If you're using [hackmd.io](https://hackmd.io) to host the clarity pad, you can just paste this raw text into a new pad there.  Hackmd uses markdown, so this text will be formatted all nice automatically._
 
 ----
 ```
